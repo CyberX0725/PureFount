@@ -23,8 +23,8 @@ Typure 是 PureFount 的原生应用与孵化项目，两者采用统一、宽�
 
 | 文件 | 词条数 | 格式 | 用途 |
 | --- | ---: | --- | --- |
-| `purefount.dict.yaml` | 534,550 | `词条<Tab>拼音<Tab>权重` | 简体中文词库 |
-| `purefount_traditional.dict.yaml` | 531,258 | `词条<Tab>拼音<Tab>权重` | 繁体中文词库 |
+| `purefount.dict.yaml` | 293,429 | `词条<Tab>拼音<Tab>权重` | 简体中文词库 |
+| `purefount_traditional.dict.yaml` | 290,484 | `词条<Tab>拼音<Tab>权重` | 繁体中文词库 |
 
 仓库不包含输入方案、键位、标点、候选栏、主题、用户配置、OpenCC 运行文件或特定输入法安装包。你可以把 PureFount 接入自己的 Rime 方案，而不会覆盖原有输入法配置。
 
@@ -95,7 +95,7 @@ translator:
 
 发布前已验证两份词典：
 
-- 简体词典 `purefount.dict.yaml` 共 534,550 条词条，繁体词典 `purefount_traditional.dict.yaml` 共 531,258 条词条；
+- 简体词典 `purefount.dict.yaml` 共 293,429 条词条，繁体词典 `purefount_traditional.dict.yaml` 共 290,484 条词条；
 - 每条均恰好包含词条、拼音和正整数权重三列，无重复 `(词条, 拼音)` 键；
 - 不含空词条、空拼音或无法解析的权重；
 - Rime 词典名称与文件名一致。
@@ -104,6 +104,6 @@ translator:
 
 ## 来源与许可
 
-PureFount 项目本身采用 [MIT License](LICENSE)。词典数据已从来源清晰且与 MIT 协议兼容的宽松开源项目（MIT / WTFPL / Unicode / Apache-2.0）重新构建，已移除原先包含的不明授权及 LGPL 来源，可直接用于 MIT 开源输入法及衍生项目。
+PureFount 项目本身采用 [MIT License](LICENSE)。词典数据已从来源清晰且与 MIT 协议兼容的宽松开源项目（MIT / CC BY 4.0 / WTFPL / Unicode / Apache-2.0）重新构建，已移除原先包含的不明授权及 LGPL 来源，可直接用于 MIT 开源输入法及衍生项目。
 
 完整上游来源、排除范围与署名见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
