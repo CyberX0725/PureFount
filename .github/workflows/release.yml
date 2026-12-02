@@ -1,0 +1,36 @@
+name: Release PureFount Dictionaries
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Package dictionary archives
+        run: |
+          mkdir -p dist
+          cp purefount.dict.yaml dist/
+          cp purefount_traditional.dict.yaml dist/
+          zip -j "dist/purefount-${GITHUB_REF_NAME}-simplified.zip" purefount.dict.yaml LICENSE THIRD_PARTY_NOTICES.md
+          zip -j "dist/purefount-${GITHUB_REF_NAME}-traditional.zip" purefount_traditional.dict.yaml LICENSE THIRD_PARTY_NOTICES.md
+          (cd dist && sha256sum * > SHA256SUMS.txt)
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            dist/purefount.dict.yaml
+            dist/purefount_traditional.dict.yaml
+            dist/purefount-${{ github.ref_name }}-simplified.zip
+            dist/purefount-${{ github.ref_name }}-traditional.zip
+            dist/SHA256SUMS.txt

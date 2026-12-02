@@ -30,11 +30,15 @@ Typure 是 PureFount 的原生应用与孵化项目，两者采用统一、宽�
 
 ## 获取
 
+### 方式一：从 Releases 直接下载（推荐）
+
+前往 [GitHub Releases](https://github.com/CyberX0725/PureFount/releases) 下载对应版本的简体或繁体 `.dict.yaml` 文件（或打包好的 `.zip` 压缩包），直接放入 Rime 用户目录即可使用。
+
+### 方式二：Git 克隆
+
 ```bash
 git clone https://github.com/CyberX0725/PureFount.git
 ```
-
-也可以只下载需要的 `.dict.yaml` 文件。
 
 ## 在 Rime 中使用
 
