@@ -1,0 +1,116 @@
+{
+  "pinyin/kMandarin_8105.txt": {
+    "url": "https://raw.githubusercontent.com/mozillazg/pinyin-data/056e333e26926c3f532519264ec32a6c71aafed2/kMandarin_8105.txt",
+    "transfer_encoding": "raw",
+    "bytes": 168050,
+    "sha256": "3538219db8ef4809e8de51c82655aedabacbc54f92acbe6a0e6925156f845f76"
+  },
+  "pinyin/kMandarin.txt": {
+    "url": "https://raw.githubusercontent.com/mozillazg/pinyin-data/056e333e26926c3f532519264ec32a6c71aafed2/kMandarin.txt",
+    "transfer_encoding": "raw",
+    "bytes": 925875,
+    "sha256": "643c38f4a533ac6f25d16390c3b09df41bac8e8f476da88cd18371fdb299198a"
+  },
+  "jieba/jieba/dict.txt": {
+    "url": "https://raw.githubusercontent.com/fxsjy/jieba/67fa2e36e72f69d9134b8a1037b83fbb070b9775/jieba/dict.txt",
+    "transfer_encoding": "raw",
+    "bytes": 5071852,
+    "sha256": "7197c3211ddd98962b036cdf40324d1ea2bfaa12bd028e68faa70111a88e12a8"
+  },
+  "thuocl/data/THUOCL_IT.txt": {
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_IT.txt",
+    "transfer_encoding": "raw",
+    "bytes": 308187,
+    "sha256": "e8cd42c9f5559735fa3bfb91515cbe051f991efd4a803038a1d5c0da85af3526"
+  },
+  "thuocl/data/THUOCL_animal.txt": {
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_animal.txt",
+    "transfer_encoding": "raw",
+    "bytes": 320553,
+    "sha256": "bcdc95a32fe713d4bc32957ae26174e3b464908e318e821c9abb295e90249145"
+  },
+  "thuocl/data/THUOCL_caijing.txt": {
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_caijing.txt",
+    "transfer_encoding": "raw",
+    "bytes": 62296,
+    "sha256": "68e63d2009e59c6f388eeaa789d19b6a681657de3e8e56cc3479b21cd8548542"
+  },
+  "thuocl/data/THUOCL_car.txt": {
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_car.txt",
+    "transfer_encoding": "raw",
+    "bytes": 32492,
+    "sha256": "58ffd756b89e8574852bc72c254276a1d7fa8821342eb3cbf3be73ca33ab921c"
+  },
+  "thuocl/data/THUOCL_chengyu.txt": {
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_chengyu.txt",
+    "transfer_encoding": "raw",
+    "bytes": 166549,
+    "sha256": "c339d5d6e37d4f8ecdcb82f2a02b7fdfc66796f0a5215155f2aff8a77e89a7eb"
+  },
+  "thuocl/data/THUOCL_diming.txt": {
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_diming.txt",
+    "transfer_encoding": "raw",
+    "bytes": 640673,
+    "sha256": "ca5574399da5750a2c36dc373f36e31a66ed1f8a4b21646df6ca44ec0b888d89"
+  },
+  "thuocl/data/THUOCL_food.txt": {
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_food.txt",
+    "transfer_encoding": "raw",
+    "bytes": 144749,
+    "sha256": "084caa96ad4f976720003e9420097ba7cb5ddbb17f9f8c8f76bc4b8e0cc777fd"
+  },
+  "thuocl/data/THUOCL_law.txt": {
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_law.txt",
+    "transfer_encoding": "raw",
+    "bytes": 277745,
+    "sha256": "8ef1a5f41052ac95dedde88b167c5031a43b3e0211bf128b6125736cc76ef7b2"
+  },
+  "thuocl/data/THUOCL_lishimingren.txt": {
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_lishimingren.txt",
+    "transfer_encoding": "raw",
+    "bytes": 163136,
+    "sha256": "d0e5094016e6db8c55d363dc022f48f7b1753cf6d07e216f63cf522ce8e53605"
+  },
+  "thuocl/data/THUOCL_medical.txt": {
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_medical.txt",
+    "transfer_encoding": "raw",
+    "bytes": 308805,
+    "sha256": "a01f39f1677af0b6a620bbc68bf293e8e436f06248b74adb625cd61d9ad7bbcd"
+  },
+  "thuocl/data/THUOCL_poem.txt": {
+    "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_poem.txt",
+    "transfer_encoding": "raw",
+    "bytes": 294695,
+    "sha256": "f7045571f57114a3a70d2eaaeec8f991897d536be808f93161709f1289c8108c"
+  },
+  "aime/feeds/ai-companies-products.txt": {
+    "url": "https://raw.githubusercontent.com/zoolapp/aime-dicts/6dc3b90e9936c6d87ea9c9297565f42c6b98f7c1/feeds/ai-companies-products.txt",
+    "transfer_encoding": "raw",
+    "bytes": 4705,
+    "sha256": "f1953b4ce434d30fe7ac8170eb8643ceba1a048cacc91962c3443094ab4915da"
+  },
+  "aime/feeds/ai-terms-dev-tools.txt": {
+    "url": "https://raw.githubusercontent.com/zoolapp/aime-dicts/6dc3b90e9936c6d87ea9c9297565f42c6b98f7c1/feeds/ai-terms-dev-tools.txt",
+    "transfer_encoding": "raw",
+    "bytes": 4241,
+    "sha256": "b5015cc7ccd71cc175b6a7c86c8e0b0a44873b569af4eecf2e3594d0a696ed4c"
+  },
+  "aime/feeds/internet-brands-platforms.txt": {
+    "url": "https://raw.githubusercontent.com/zoolapp/aime-dicts/6dc3b90e9936c6d87ea9c9297565f42c6b98f7c1/feeds/internet-brands-platforms.txt",
+    "transfer_encoding": "raw",
+    "bytes": 4432,
+    "sha256": "b40682e6469af56983dc4173bb1407d83947502488e91cf1538c37433fa8c297"
+  },
+  "aosp/jni/data/rawdict_utf16_65105_freq.txt": {
+    "url": "https://android.googlesource.com/platform/packages/inputmethods/PinyinIME/+/49aebad1c1cfbbcaa9288ffed5161e79e57c3679/jni/data/rawdict_utf16_65105_freq.txt?format=TEXT",
+    "transfer_encoding": "base64",
+    "bytes": 3570346,
+    "sha256": "408700f28a56091fa07f3b849a0f134fbfc71e6b2ae9b3f52973a5b076f599ff"
+  },
+  "subtlex/Files_S1.zip": {
+    "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0010729.s002",
+    "transfer_encoding": "raw",
+    "bytes": 1760600,
+    "sha256": "cced9cb382914b93956a24fd06c10de709d351ff4501ac94c9ab136004421f07"
+  }
+}

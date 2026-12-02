@@ -1,3 +1,6 @@
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+.source-inputs/
+__pycache__/
