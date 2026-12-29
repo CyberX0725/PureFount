@@ -1,6 +1,33 @@
+# Local desktop and editor files
 .DS_Store
 Thumbs.db
 Desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
 
-.source-inputs/
+# Restored sources, local audits and release output
+/.source-inputs/
+/dist/
+/purefount-v*.zip
+/SHA256SUMS.txt
+
+# Rime deployment and test data
+/build/
+*.userdb/
+*.userdb.txt
+*.log
+
+# Python environments and caches
+.venv/
+venv/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local configuration
+.env
+.env.*
+!.env.example

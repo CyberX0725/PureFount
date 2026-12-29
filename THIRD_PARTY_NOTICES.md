@@ -1,6 +1,6 @@
 # 第三方来源与许可声明
 
-本声明适用于 PureFount 2.2.0。PureFount 自有部分采用 [MIT](LICENSE)，第三方数据适用各自的许可。分发词库时，请随附本声明、项目 LICENSE、AOSP-NOTICE.txt 和 UNICODE-LICENSE.txt。准确的下载地址、文件长度与 SHA-256 见 [sources.lock.json](sources.lock.json)。
+本声明适用于 PureFount 2.2.1。PureFount 自有部分采用 [MIT](LICENSE)，第三方数据适用各自的许可。分发词库时，请随附本声明、项目 LICENSE、AOSP-NOTICE.txt 和 UNICODE-LICENSE.txt。准确的下载地址、文件长度与 SHA-256 见 [sources.lock.json](sources.lock.json)。
 
 词表使用锁定输入重新生成。处理包括取样、汉字过滤、注音规范化、权重换算、简繁转换和同词同码合并。2.1 或 2.1.1 的成品词库仅作为回归比较参照。
 
@@ -14,7 +14,7 @@
 | AIME 词表 | © 2026 Luo Lei 及贡献者，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。读取锁定的三个 feeds 文件中的全汉字词条、拼音和权重，重新换算权重。[锁定版本](https://github.com/zoolapp/aime-dicts/tree/6dc3b90e9936c6d87ea9c9297565f42c6b98f7c1) |
 | OpenCC | 使用 `opencc-python-reimplemented==0.1.7` 的 t2s 和 s2t 配置。转换库本身及其运行数据未随词库 ZIP 提供。[转换包装库](https://pypi.org/project/opencc-python-reimplemented/0.1.7/) · [OpenCC](https://github.com/BYVoid/OpenCC) |
 
-常用口语例句、部分读音和正式地名为独立复核后收录。人工修正与采用的词频规则见 [构建脚本](scripts/rebuild_dictionary.py)。地名核对参考民政部区划数据和主管部门对地名读音的说明。[区划数据引用](https://std.samr.gov.cn/dcpspTools/gbPlan/download?path=%2Fzxd%2F2023000895%2F20_%E6%A0%87%E5%87%86%E8%B5%B7%E8%8D%89%2F20_WD_2023000895_%E5%9F%8E%E9%95%87%E5%9B%AD%E6%9E%97%E7%BB%BF%E5%8C%96%E6%A0%91%E7%A7%8D%E5%8C%BA%E5%88%92%E6%8C%87%E5%8D%97.pdf#page=25) · [六安市读音](https://www.moe.gov.cn/fbh/live/2021/53486/mtbd/202106/t20210602_535146.html)
+常用口语例句、部分读音和正式地名为独立复核后收录。人工修正与采用的词频规则见 [构建脚本](https://github.com/CyberX0725/PureFount/blob/main/scripts/rebuild_dictionary.py)。地名核对参考民政部区划数据和主管部门对地名读音的说明。[区划数据引用](https://std.samr.gov.cn/dcpspTools/gbPlan/download?path=%2Fzxd%2F2023000895%2F20_%E6%A0%87%E5%87%86%E8%B5%B7%E8%8D%89%2F20_WD_2023000895_%E5%9F%8E%E9%95%87%E5%9B%AD%E6%9E%97%E7%BB%BF%E5%8C%96%E6%A0%91%E7%A7%8D%E5%8C%BA%E5%88%92%E6%8C%87%E5%8D%97.pdf#page=25) · [六安市读音](https://www.moe.gov.cn/fbh/live/2021/53486/mtbd/202106/t20210602_535146.html)
 
 ## MIT 上游授权全文
 

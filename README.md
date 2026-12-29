@@ -21,8 +21,10 @@ Typure 是 PureFount 的原生应用与孵化项目，两者分别提供输入�
 
 | 文件 | 词条数 | 格式 | 用途 |
 | --- | ---: | --- | --- |
-| `purefount.dict.yaml` | 496,033 | `词条<Tab>拼音<Tab>权重` | 简体中文词库 |
-| `purefount_traditional.dict.yaml` | 492,293 | `词条<Tab>拼音<Tab>权重` | 繁体中文词库 |
+| `purefount.dict.yaml` | 496,114 | `词条<Tab>拼音<Tab>权重` | 简体中文词库 |
+| `purefount_traditional.dict.yaml` | 492,368 | `词条<Tab>拼音<Tab>权重` | 繁体中文词库 |
+
+简体词库区分「看着」「着急」和「显著」「著作」。繁体词库采用「看著」「著急」「顯著」「著作」的写法，同时保留单字「着」供选用。
 
 仓库不包含输入方案、键位、标点、候选栏、主题、用户配置、OpenCC 运行文件或特定输入法安装包。你可以把 PureFount 接入自己的 Rime 方案，而不会覆盖原有输入法配置。
 
@@ -93,11 +95,15 @@ translator:
 
 不使用 Rime 的程序可以跳过头部，按制表符解析正文。权重为正整数，数值越大通常表示优先级越高。
 
+单字排序优先参考独立成词的频次，降低字在其他词中出现次数的影响。例如「自己」中的「己」不会按同等权重计入单字候选。部分常用单字和口语词组另设最低权重，具体数值见[构建脚本](scripts/rebuild_dictionary.py)。
+
+「模具」及其复合词支持 `mu ju` 和 `mo ju` 两种输入，主读音采用 `mu ju`。读音参考[《人民日报海外版》](https://paper.people.com.cn/rmrbhwb/html/2023-03/18/content_25970923.htm)和[《國語辭典簡編本》](https://dict.concised.moe.edu.tw/dictView.jsp?ID=3663&la=1&powerMode=0)。
+
 ## 数据质量
 
 发布前已验证两份词典：
 
-- 简体词典 `purefount.dict.yaml` 共 496,033 条词条，繁体词典 `purefount_traditional.dict.yaml` 共 492,293 条词条；
+- 简体词典 `purefount.dict.yaml` 共 496,114 条词条，繁体词典 `purefount_traditional.dict.yaml` 共 492,368 条词条；
 - 每条均恰好包含词条、拼音和正整数权重三列，无重复 `(词条, 拼音)` 键；
 - 不含空词条、空拼音或无法解析的权重；
 - Rime 词典名称与文件名一致。
